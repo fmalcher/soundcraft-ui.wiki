@@ -1,0 +1,9 @@
+- Build: `nx build mixer-connection`
+- Test: `nx test mixer-connection`
+- Release with dry run: `npm run release -- --dryRun`
+- check the output!
+- Release minor (if minor is wanted): `npm run release -- --release-as minor`
+- Push: `git push --follow-tags origin main`
+- Build for publishing: `nx build mixer-connection`
+- Go to dist folder: `cd dist/packages/mixer-connection`
+- Publish to NPM: `npm publish`
