@@ -7,3 +7,4 @@
 - Build for publishing: `nx build mixer-connection`
 - Go to dist folder: `cd dist/packages/mixer-connection`
 - Publish to NPM: `npm publish`
+- Create release on GitHub with existing new tag
