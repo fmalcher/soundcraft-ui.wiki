@@ -3,6 +3,9 @@
 - Release with dry run: `npm run release -- --dryRun`
 - check the output!
 - Release minor (if minor is wanted): `npm run release -- --release-as minor`
+- re-format `CHANGELOG.md` (`-` instead of `*`)
+- Delete tag: `git tag -d <tag>`
+- TBC
 - Push: `git push --follow-tags origin main`
 - Build for publishing: `nx build mixer-connection`
 - Go to dist folder: `cd dist/packages/mixer-connection`
