@@ -1,13 +1,46 @@
-- Build: `nx build mixer-connection`
-- Test: `nx test mixer-connection`
-- Release with dry run: `npm run release -- --dryRun`
-- check the output!
-- Release minor (if minor is wanted): `npm run release -- --release-as minor`
-- re-format `CHANGELOG.md` (`-` instead of `*`)
-- Delete tag: `git tag -d <tag>`
-- TBC
-- Push: `git push --follow-tags origin main`
-- Build for publishing: `nx build mixer-connection`
-- Go to dist folder: `cd dist/packages/mixer-connection`
-- Publish to NPM: `npm publish`
-- Create release on GitHub with existing new tag
+Build, test and dry-run, then check the output!
+
+```
+nx build mixer-connection
+nx test mixer-connection
+npm run release -- --dryRun
+```
+
+Release (auto or minor)
+
+```
+npm run release
+npm run release -- --release-as minor
+```
+
+re-format `CHANGELOG.md` (`-` instead of `*`)
+
+```
+nx format
+```
+
+commit changes and create tag
+
+```
+git add -A
+git commit -m "chore(release): X.Y.Z"
+git tag -a vX.Y.Z -m "vX.Y.Z"
+```
+
+
+Push
+
+```
+git push --follow-tags origin main
+```
+
+Build for publishing and publish to NPM:
+
+```
+nx build mixer-connection
+cd dist/packages/mixer-connection
+npm publish
+```
+
+
+[Create release on GitHub](https://github.com/fmalcher/soundcraft-ui/releases/new) with existing new tag
