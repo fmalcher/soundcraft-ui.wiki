@@ -43,4 +43,6 @@ npm publish
 ```
 
 
-[Create release on GitHub](https://github.com/fmalcher/soundcraft-ui/releases/new) with existing new tag
+- [Create release on GitHub](https://github.com/fmalcher/soundcraft-ui/releases/new) with existing new tag
+- use `vX.Y.Z` as release title
+- use section from [CHANGELOG.md](https://github.com/fmalcher/soundcraft-ui/blob/main/CHANGELOG.md) (without headline) as the description
