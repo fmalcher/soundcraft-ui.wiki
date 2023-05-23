@@ -38,8 +38,7 @@ Build for publishing and publish to NPM:
 
 ```
 nx build mixer-connection
-cd dist/packages/mixer-connection
-npm publish
+node tools/scripts/publish.mjs mixer-connection X.Y.Z latest <OTP>
 ```
 
 
