@@ -13,10 +13,12 @@ npm run release
 npm run release -- --release-as minor
 ```
 
+**For patch releases, manually take care of the correct headline level (`###`)** 
+
 re-format `CHANGELOG.md` (`-` instead of `*`)
 
 ```
-nx format
+npx nx format
 ```
 
 commit changes and create tag
